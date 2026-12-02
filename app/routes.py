@@ -1,6 +1,5 @@
-from flask import Flask
+from app import app
 
-app = Flask(__name__)
 
 # Задание 1: Простые маршруты
 @app.route("/hello")
@@ -39,6 +38,3 @@ def greet_with_age(name, age):
         return f"Hello, {name}. You are {age} years old."
     except ValueError:
         return "Invalid age input.", 400
-
-if __name__ == "__main__":
-    app.run(debug=True)
