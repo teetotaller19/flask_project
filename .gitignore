@@ -15,4 +15,6 @@ __pycache__/
 # Кеш тестирования
 .pytest_cache/
 
+# Файлы с кодом из уроков и с домашкой
 study_scratch.py
+homework_scratch.py
